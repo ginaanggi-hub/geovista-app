@@ -1,0 +1,6 @@
+{
+  "name": "GEOVISTA — Eksplorasi Transformasi Geometri",
+  "description": "Aplikasi pembelajaran matematika interaktif kelas XII SMA/SMK materi Transformasi Geometri dengan pendekatan Deep Learning dan berbasis STEM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
